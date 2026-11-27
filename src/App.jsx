@@ -10,7 +10,7 @@ export default function App() {
     <div className="min-h-screen flex flex-col bg-white text-[#111111]">
       <Header />
 
-      <main className="flex-1 max-w-4xl mx-auto px-4 sm:px-6 py-6 w-full">
+      <main className="flex-1 max-w-5xl lg:max-w-6xl mx-auto px-4 sm:px-6 py-6 w-full">
         <ThingsILoveSection categories={categories} />
       </main>
 
